@@ -109,7 +109,21 @@ Star the repo if you find it useful! ⭐
 
 ## Star History 📈
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Multi-Country-Payroll&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Multi-Country-Payroll&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Multi-Country-Payroll&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Multi-Country-Payroll&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Multi-Country-Payroll&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Multi-Country-Payroll&type=date&legend=top-left)
+
+---
+
+## Support ❤️
+
+Thank you for checking out this curated list! If you find this repository useful, please consider:
+
+- ⭐ **Starring** this repo to help others discover it
+- 🍴 **Forking** it to create your own curated list
+- 📢 **Sharing** it with your network and colleagues
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing maintenance
+
+Your support keeps this project alive and helps the global payroll community! 🙏
 
 ---
 

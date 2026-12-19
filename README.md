@@ -57,7 +57,7 @@ The **global multi-country payroll market** is estimated at **$25–35 billion U
 
 ## Open-Source GitHub Projects 💻
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | **[PayrollEngine](https://github.com/Payroll-Engine/PayrollEngine)** | [![GitHub Repo stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers) | Open-source, API-first framework for regulation-driven payroll applications — multi-tenant, multi-country, and multi-industry with stackable country regulation layers and MCP AI tools. |
 | **[Frappe HR](https://github.com/frappe/hrms)** | [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) | Comprehensive open-source HR and payroll suite supporting multi-company salary structures, configurable regional income tax slabs, off-cycle runs, and ERPNext accounting sync. |
@@ -74,7 +74,7 @@ The **global multi-country payroll market** is estimated at **$25–35 billion U
 | **[T4127 Engine](https://github.com/T4127/T4127Engine)** | [![GitHub Repo stars](https://img.shields.io/github/stars/T4127/T4127Engine?style=social&color=white)](https://github.com/T4127/T4127Engine/stargazers) | Open-source Canadian payroll deductions calculator implementing CRA T4127 formulas across all provinces and territories, validated against official PDOC test cases. |
 | **[JantaHR](https://github.com/jantahr/jantahr)** | [![GitHub Repo stars](https://img.shields.io/github/stars/jantahr/jantahr?style=social&color=white)](https://github.com/jantahr/jantahr/stargazers) | Self-hosted open-source HR and payroll platform supporting multi-region statutory deductions, bank advice files, and compliance deadline tracking. |
 
-> **Sorting**: By GitHub stars (descending). Star badges link to each repo's stargazers page. Click to see current counts.
+> **Sorting**: By GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page. Click to see current counts.
 
 ### Additional Strong Open-Source Options 🔧
 

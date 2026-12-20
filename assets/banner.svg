@@ -176,7 +176,7 @@
     </text>
     
     <!-- Decorative separator line -->
-    <line x1="400" y2="0" x2="800" y1="210" y2="210" 
+    <line x1="400" x2="800" y1="210" y2="210" 
           stroke="url(#titleGradient)" 
           stroke-width="2" 
           opacity="0.6"
